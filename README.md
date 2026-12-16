@@ -1,14 +1,14 @@
 XBOX Controller as Mouse\
 Use an Xbox 360 controller as a mouse on Windows. Starts at login, works in admin apps, and pauses automatically during games.
 
-**Features:-**
-Left stick : move cursor
-A : left click equivalent (press twice quickly = double click / open, can also hold to drag files)
-B : right click equivalent
-LT : Delete key
-Right stick : scroll (up/down and left/right)
+**Features:-**\
+Left stick : move cursor\
+A : left click equivalent (press twice quickly = double click / open, can also hold to drag files)\
+B : right click equivalent\
+LT : Delete key\
+Right stick : scroll (up/down and left/right)\
 
-**Please follow these simple steps:-**
+**Please follow these simple steps:-**\
 1) Install Python (3.8 or latest) from official website -> https://www.python.org/downloads/
 2) Turn off following things:
     a) Windows Setting > Gaming > XBOX Mode (disable all options)
@@ -21,10 +21,10 @@ Right stick : scroll (up/down and left/right)
 8) Restart your PC, DONE !!!!!!!!!!!!!!! PLUG AND TEST IT OUT !!!!!!!!!!!!!!!!
 
 
-**To Uninstall:-**
+**To Uninstall:-**\
 Go inside the XboxMouse folder, right click anywhere and open terminal and run-> python xbox_mouse.py --uninstall (click YES to whatever pops up!)
 
-**To change any feature speed/invertion/operation:-**
+**To change any feature speed/invertion/operation:-**\
 Change numbers of variable in settings comment of the code from xbox_mouse.py file.
 again run-> python xbox_mouse.py --install in XboxMouse folder
 Restart pc agin
