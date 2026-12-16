@@ -1,4 +1,4 @@
-XBOX Controller as Mouse
+XBOX Controller as Mouse\
 Use an Xbox 360 controller as a mouse on Windows. Starts at login, works in admin apps, and pauses automatically during games.
 
 **Features:-**
