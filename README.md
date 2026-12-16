@@ -6,12 +6,12 @@ Left stick : move cursor\
 A : left click equivalent (press twice quickly = double click / open, can also hold to drag files)\
 B : right click equivalent\
 LT : Delete key\
-Right stick : scroll (up/down and left/right)\
+Right stick : scroll (up/down and left/right)
 
-**Please follow these simple steps:-**\
+**Please follow these simple steps:-**
 1) Install Python (3.8 or latest) from official website -> https://www.python.org/downloads/
-2) Turn off following things:
-    a) Windows Setting > Gaming > XBOX Mode (disable all options)
+2) Turn off following things:\
+    a) Windows Setting > Gaming > XBOX Mode (disable all options)\
     b) Windows Setting > Gaming > Game Bar (disable all options)
 3) On the GitHub page, click the green Code button, then Download both rar files, and unzip both folders.
 4) Place the Tools folder in -> C:\
